@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">pert4_200</string>
+    <string name="data_kewarganegaraan_indonesia">Data Kewarganegaraan Indonesia</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nik">NIK</string>
+    <string name="kabupaten">Kabupaten</string>
+    <string name="kecamatan">Kecamatan</string>
+    <string name="rt">RT</string>
+    <string name="rw">RW</string>
+    <string name="jenis_kelamin">Jenis Kelamin:</string>
+    <string name="laki_laki">Laki-Laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string name="status_pernikahan">Status Pernikahan :</string>
+    <string name="simpan_data">Simpan Data</string>
+    <string name="reset_data">Reset Data</string>
+    <string name="daftar_warga_negara">Daftar Warga Negara:</string>
+    <string name="data_warga_kenegaraan_indonesia">DATA WARGA KENEGARAAN INDONESIA</string>
+    <string name="lakilaki">LAKI LAKI</string>
+    <string name="Perempuan">PEREMPUAN</string>
+</resources>

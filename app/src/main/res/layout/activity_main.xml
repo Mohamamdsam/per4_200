@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/data_warga_kenegaraan_indonesia"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"
+            android:textColor="#000000"/>
+
+        <!-- Nama Lengkap -->
+        <EditText
+            android:id="@+id/etNamaLengkap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/nama_lengkap"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- NIK -->
+        <EditText
+            android:id="@+id/etNik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/nik"
+            android:inputType="number"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Kabupaten -->
+        <EditText
+            android:id="@+id/etKabupaten"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/kabupaten"
+            android:inputType="text"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Kecamatan -->
+        <EditText
+            android:id="@+id/etKecamatan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/kecamatan"
+            android:inputType="text"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Desa -->
+        <EditText
+            android:id="@+id/etDesa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Desa"
+            android:inputType="text"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- RT -->
+        <EditText
+            android:id="@+id/etRt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/rt"
+            android:inputType="number"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- RW -->
+        <EditText
+            android:id="@+id/etRw"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/rw"
+            android:inputType="number"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Jenis Kelamin -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/jenis_kelamin"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/rbLaki"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lakilaki"
+                android:layout_marginEnd="16dp"/>
+
+            <RadioButton
+                android:id="@+id/rbPerempuan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Perempuan"/>
+        </RadioGroup>
+
+        <!-- Status Pernikahan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_pernikahan"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Button Simpan Data -->
+        <Button
+            android:id="@+id/btnSimpan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/simpan_data"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#006400"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Button Reset Data -->
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/reset_data"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8B0000"
+            android:padding="14dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Daftar Warga Header -->
+        <TextView
+            android:id="@+id/tvDaftarWarga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/daftar_warga_negara"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"/>
+
+        <!-- ListView untuk menampilkan daftar warga -->
+        <ListView
+            android:id="@+id/lvDaftarWarga"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="#F0F0F0"
+            android:padding="8dp"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
